@@ -155,7 +155,7 @@ export default function Contact() {
                 <div>
                   <p className="font-bold text-lg text-neutral-900">Email</p>
                   <a href="mailto:info@asmglass.com" className="text-neutral-600 hover:text-black transition-colors mt-1 block">
-                    info@asmglass.com
+                    sales@asmglass.in
                   </a>
                 </div>
               </li>
